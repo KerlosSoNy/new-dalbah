@@ -1,0 +1,88 @@
+<?php
+
+return [
+    'fields' => [
+        'name' => 'الاسم',
+        'email' => 'البريد الإلكتروني',
+        'email_verified_at' => 'تاريخ التحقق من البريد الإلكتروني',
+        'password' => 'كلمة المرور',
+        'is_active' => 'نشط',
+        'has_email_authentication' => 'يحتوي على تحقق بالبريد الإلكتروني',
+        'app_authentication_secret' => 'سر التحقق من التطبيق',
+        'app_authentication_recovery_codes' => 'رموز استعادة التحقق من التطبيق',
+        'created_at' => 'تاريخ الإنشاء',
+        'updated_at' => 'تاريخ التحديث',
+    ],
+    'form' => [
+        'sections' => [
+            'account_information_title' => 'معلومات الحساب',
+            'account_information_description' => 'تفاصيل معلومات الحساب',
+            'status_settings_title' => 'الحالة والإعدادات',
+            'status_settings_description' => 'تفاصيل الحالة والإعدادات',
+            'app_authentication_title' => 'التحقق من التطبيق',
+            'app_authentication_description' => 'تفاصيل التحقق من التطبيق',
+        ],
+        'fields' => [
+            'name' => 'الاسم',
+            'email' => 'البريد الإلكتروني',
+            'email_verified_at' => 'تاريخ التحقق من البريد الإلكتروني',
+            'password' => 'كلمة المرور',
+            'is_active' => 'نشط',
+            'has_email_authentication' => 'يحتوي على تحقق بالبريد الإلكتروني',
+            'app_authentication_secret' => 'سر التحقق من التطبيق',
+            'app_authentication_recovery_codes' => 'رموز استعادة التحقق من التطبيق',
+        ],
+    ],
+    'placeholders' => [
+        'name' => 'أدخل اسم المستخدم...',
+        'email' => 'أدخل عنوان البريد الإلكتروني...',
+        'password' => 'أدخل كلمة المرور...',
+        'app_authentication_secret' => 'أدخل سر التحقق من التطبيق...',
+        'app_authentication_recovery_codes' => 'أدخل رموز الاستعادة...',
+    ],
+    'help' => [
+        'name' => 'الاسم الكامل للمستخدم.',
+        'email' => 'عنوان البريد الإلكتروني لحساب هذا المستخدم.',
+        'email_verified_at' => 'متى تم التحقق من البريد الإلكتروني.',
+        'password' => 'كلمة المرور لحساب هذا المستخدم.',
+        'is_active' => 'تبديل لتفعيل أو إلغاء تفعيل هذا المستخدم.',
+        'has_email_authentication' => 'ما إذا كان هذا المستخدم لديه تحقق بالبريد الإلكتروني مفعل.',
+        'app_authentication_secret' => 'المفتاح السري للتحقق من التطبيق.',
+        'app_authentication_recovery_codes' => 'رموز الاستعادة للتحقق من التطبيق.',
+    ],
+    'table' => [
+        'columns' => [
+            'name' => 'الاسم',
+            'email' => 'البريد الإلكتروني',
+            'email_verified_at' => 'تاريخ التحقق من البريد الإلكتروني',
+            'email_verified' => 'متحقق',
+            'email_unverified' => 'غير متحقق',
+            'is_active' => 'نشط',
+            'has_email_authentication' => 'تحقق البريد',
+            'created_at' => 'تاريخ الإنشاء',
+            'updated_at' => 'تاريخ التحديث',
+        ],
+        'filters' => [
+            'is_active' => [
+                'all' => 'الكل',
+                'active' => 'نشط',
+                'inactive' => 'غير نشط',
+            ],
+            'email_verified' => [
+                'all' => 'الكل',
+                'verified' => 'متحقق',
+                'unverified' => 'غير متحقق',
+            ],
+        ],
+        'actions' => [
+            'view' => 'عرض',
+            'edit' => 'تعديل',
+            'delete' => 'حذف',
+            'bulk_delete' => 'حذف المحدد',
+            'make_email_verified' => 'تحقق البريد الإلكتروني',
+            'deactivate_user' => 'إلغاء تفعيل المستخدم',
+            'activate_user' => 'تفعيل المستخدم',
+        ],
+        'empty' => 'لم يتم العثور على مستخدمين.',
+    ],
+];

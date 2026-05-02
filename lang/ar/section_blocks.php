@@ -1,0 +1,81 @@
+<?php
+
+return [
+    'fields' => [
+        'section_id' => 'القسم',
+        'title' => 'العنوان',
+        'key' => 'المفتاح',
+        'is_active' => 'نشط',
+        'contents' => 'محتويات الوحدة',
+        'created_at' => 'تاريخ الإنشاء',
+        'updated_at' => 'تاريخ التحديث',
+        'add_content' => 'إضافة محتوى',
+        'single' => 'وحدة واحدة',
+        'multiple' => 'وحدات متعددة',
+        'type' => 'النوع',
+        'text' => 'نص',
+        'rich_text_value' => 'نص منسق',
+        'image' => 'صورة',
+        'video' => 'فيديو',
+        'page' => 'الصفحة',
+    ],
+    'form' => [
+        'sections' => [
+            'block_information_title' => 'معلومات الوحدة',
+            'block_information_description' => 'تفاصيل معلومات الوحدة',
+        ],
+        'fields' => [
+            'section_id' => 'القسم',
+            'title' => 'العنوان',
+            'key' => 'المفتاح',
+            'is_active' => 'نشط',
+            'contents' => 'محتويات الوحدة',
+        ],
+    ],
+    'placeholders' => [
+        'section_id' => 'اختر القسم...',
+        'title' => 'أدخل عنوان الوحدة...',
+        'key' => 'أدخل مفتاح الوحدة...',
+        'contents' => 'أضف محتويات الوحدة...',
+    ],
+    'help' => [
+        'section_id' => 'اختر القسم لهذه الوحدة.',
+        'title' => 'عنوان الوحدة.',
+        'key' => 'معرف فريد للوحدة.',
+        'is_active' => 'تبديل لتفعيل أو إلغاء تفعيل هذه الوحدة.',
+        'contents' => 'قم بتكوين المحتويات لهذه الوحدة.',
+    ],
+    'table' => [
+        'columns' => [
+            'section_id' => 'القسم',
+            'title' => 'العنوان',
+            'key' => 'المفتاح',
+            'page_title' => 'الصفحة',
+            'is_active' => 'نشط',
+            'created_at' => 'تاريخ الإنشاء',
+            'updated_at' => 'تاريخ التحديث',
+            'type' => 'النوع',
+            'order' => 'الترتيب',
+            'deleted_at' => 'تاريخ الحذف',
+            'trashed_filter' => 'المحذوفة',
+        ],
+        'filters' => [
+            'is_active' => [
+                'all' => 'الكل',
+                'active' => 'نشط',
+                'inactive' => 'غير نشط',
+            ],
+            'section_id' => 'القسم',
+        ],
+        'actions' => [
+            'view' => 'عرض',
+            'edit' => 'تعديل',
+            'delete' => 'حذف',
+            'bulk_delete' => 'حذف المحدد',
+            'change_active_status' => 'تغيير الحالة النشطة',
+            'export' => 'تصدير',
+            'import' => 'استيراد',
+        ],
+        'empty' => 'لم يتم العثور على وحدات الأقسام.',
+    ],
+];

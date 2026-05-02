@@ -1,0 +1,31 @@
+.slider-container {
+  width: 100%;
+}
+
+.slides-container {
+  backface-visibility: hidden;
+  transform-style: preserve-3d;
+}
+
+.slide {
+  backface-visibility: hidden;
+}
+
+.coverflow-slide {
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.coverflow-active {
+    z-index: 10;
+}
+
+.coverflow-inactive {
+    z-index: 1;
+}
+
+.base-slide {
+    background: white;
+    border-radius: 8px;
+}

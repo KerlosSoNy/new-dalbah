@@ -1,0 +1,88 @@
+<?php
+
+return [
+    'fields' => [
+        'name' => 'Name',
+        'email' => 'Email',
+        'email_verified_at' => 'Email Verified At',
+        'password' => 'Password',
+        'is_active' => 'Active',
+        'has_email_authentication' => 'Has Email Authentication',
+        'app_authentication_secret' => 'App Authentication Secret',
+        'app_authentication_recovery_codes' => 'App Authentication Recovery Codes',
+        'created_at' => 'Created At',
+        'updated_at' => 'Updated At',
+    ],
+    'form' => [
+        'sections' => [
+            'account_information_title' => 'Account Information',
+            'account_information_description' => 'Account Information Description',
+            'status_settings_title' => 'Status & Settings',
+            'status_settings_description' => 'Status & Settings Description',
+            'app_authentication_title' => 'App Authentication',
+            'app_authentication_description' => 'App Authentication Description',
+        ],
+        'fields' => [
+            'name' => 'Name',
+            'email' => 'Email',
+            'email_verified_at' => 'Email Verified At',
+            'password' => 'Password',
+            'is_active' => 'Active',
+            'has_email_authentication' => 'Has Email Authentication',
+            'app_authentication_secret' => 'App Authentication Secret',
+            'app_authentication_recovery_codes' => 'App Authentication Recovery Codes',
+        ],
+    ],
+    'placeholders' => [
+        'name' => 'Enter user name...',
+        'email' => 'Enter email address...',
+        'password' => 'Enter password...',
+        'app_authentication_secret' => 'Enter app authentication secret...',
+        'app_authentication_recovery_codes' => 'Enter recovery codes...',
+    ],
+    'help' => [
+        'name' => 'The full name of the user.',
+        'email' => 'The email address for this user account.',
+        'email_verified_at' => 'When the email was verified.',
+        'password' => 'The password for this user account.',
+        'is_active' => 'Toggle to activate or deactivate this user.',
+        'has_email_authentication' => 'Whether this user has email authentication enabled.',
+        'app_authentication_secret' => 'Secret key for app authentication.',
+        'app_authentication_recovery_codes' => 'Recovery codes for app authentication.',
+    ],
+    'table' => [
+        'columns' => [
+            'name' => 'Name',
+            'email' => 'Email',
+            'email_verified_at' => 'Email Verified At',
+            'email_verified' => 'Verified',
+            'email_unverified' => 'Unverified',
+            'is_active' => 'Active',
+            'has_email_authentication' => 'Email Auth',
+            'created_at' => 'Created At',
+            'updated_at' => 'Updated At',
+        ],
+        'filters' => [
+            'is_active' => [
+                'all' => 'All',
+                'active' => 'Active',
+                'inactive' => 'Inactive',
+            ],
+            'email_verified' => [
+                'all' => 'All',
+                'verified' => 'Verified',
+                'unverified' => 'Unverified',
+            ],
+        ],
+        'actions' => [
+            'view' => 'View',
+            'edit' => 'Edit',
+            'delete' => 'Delete',
+            'bulk_delete' => 'Delete Selected',
+            'make_email_verified' => 'Make Email Verified',
+            'deactivate_user' => 'Deactivate User',
+            'activate_user' => 'Activate User',
+        ],
+        'empty' => 'No users found.',
+    ],
+];

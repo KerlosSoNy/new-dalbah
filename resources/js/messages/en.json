@@ -1,0 +1,616 @@
+{
+    "navbar": {
+        "homepage": "Home",
+        "about": "About Us",
+        "company": "Company",
+        "services": "Services",
+        "products": "Products",
+        "articles": "Articles",
+        "categories": "Categories",
+        "about_factory": "About Factory",
+        "preparation_and_packaging": "Preparation and Packaging",
+        "deliver": "Deliver",
+        "contact": "Contact Us",
+        "ourGoals": "Our Goals",
+        "ourValues": "Our Values",
+        "ourHistory": "Our History",
+        "business_area": "Business Area"
+    },
+    "achievements": {
+        "sectionTitle": "Our Achievements",
+        "mainTitle": {
+            "part1": "Our numbers speak of our achievements... ",
+            "highlight1": "Six decades",
+            "part2": "of work and experience in ",
+            "highlight2": "the wood industry"
+        },
+        "point1": "Since 1960 until today, we strive for continuous expansion and development through advanced production lines and a strong distribution network,",
+        "point2": "And our commitment to quality and sustainability makes us one of the leading names in the Palestinian wood market"
+    },
+    "statistics": {
+        "stat1": {
+            "value": "99%",
+            "label": "Safe Delivery Rate"
+        },
+        "stat2": {
+            "value": "1M+",
+            "label": "Satisfied Customers"
+        },
+        "stat3": {
+            "value": "9+",
+            "label": "Countries We Serve"
+        },
+        "stat4": {
+            "value": "25+",
+            "label": "Years of Experience"
+        }
+    },
+    "products": {
+        "sectionTitle": "Our Products",
+        "mainTitle": {
+            "highlight1": "Key Products",
+            "text1": ": We manufacture ",
+            "highlight2": "a wide range ",
+            "text2": "of ",
+            "highlight3": "wood",
+            "text3": " and innovative wooden solutions"
+        },
+        "description1": "We meet all your needs with the highest quality, with innovative designs and carefully selected materials to ensure the best performance and appearance that lasts for years.",
+        "description2": "We offer a diverse range of natural and manufactured wood such as hardwood, softwood, MDF, HPL and more, with high quality and full compliance with sustainability standards"
+    },
+    "footer": {
+        "copyright": "© {{year}} Dalbah, All rights reserved",
+        "siteMap": {
+            "title": "Site Map",
+            "home": "Home",
+            "sustainability": "Environmental Sustainability",
+            "workAreas": "Work Areas",
+            "products": "Products",
+            "contactUs": "Contact Us"
+        },
+        "quickLinks": {
+            "title": "Quick Links",
+            "aboutUs": "About Us",
+            "ourGoals": "Our Goals",
+            "companyProfile": "Company Profile",
+            "ourValues": "Our Values",
+            "ourHistory": "Our History"
+        },
+        "contact": {
+            "title": "Contact Us",
+            "phone": "+123 456 7890",
+            "email": "support@mm.com",
+            "address": "123 Example Street, Cairo, Egypt"
+        }
+    },
+    "vision": {
+        "sectionTitle": "Our Vision",
+        "mainTitle": {
+            "text1": "We believe that sustainability is ",
+            "highlight": "the future of the wood industry"
+        },
+        "subtitle": "We are committed to using an eco-friendly approach at all stages of production to reduce waste and protect our natural resources",
+        "card1": {
+            "number": "01",
+            "title": "80% Waste Reduction",
+            "description": "We reuse leftover materials and employ resources efficiently to reduce waste at all manufacturing stages."
+        },
+        "card2": {
+            "number": "02",
+            "title": "Sustainable Raw Materials",
+            "description": "We reuse leftover materials and employ resources efficiently to reduce waste at all manufacturing stages."
+        },
+        "card3": {
+            "number": "03",
+            "title": "Energy Consumption Efficiency",
+            "description": "We use energy-saving production techniques that ensure reduced emissions and minimize environmental impact."
+        },
+        "card4": {
+            "number": "04",
+            "title": "Balance Between Consumption and Planting",
+            "description": "We are committed to planting new trees to compensate for the natural wood resources we use."
+        }
+    },
+    "wood": {
+        "product1": {
+            "title": {
+                "highlight": "Pine Wood",
+                "text": " Natural White"
+            },
+            "description": "Natural lightweight wood that is easy to process and shape, ideal for interior work and modern decorations. Distinguished by its scent"
+        },
+        "product2": {
+            "title": {
+                "highlight": "Pine Wood",
+                "text": " Natural White"
+            },
+            "description": "Natural lightweight wood that is easy to process and shape, ideal for interior work and modern decorations. Distinguished by its scent"
+        },
+        "product3": {
+            "title": {
+                "highlight": "Pine Wood",
+                "text": " Natural White"
+            },
+            "description": "Natural lightweight wood that is easy to process and shape, ideal for interior work and modern decorations. Distinguished by its scent"
+        }
+    },
+    "banner": {
+        "company": "Company",
+        "companyName": "Bassam Dallah",
+        "tradingSubtitle": "for Wood Trading",
+        "experienceHighlight": "Established expertise since 1960",
+        "description": "We offer a diverse range of natural and manufactured wood products of the highest quality. We adopt a sustainability approach to reduce waste and meet the needs of local and global markets through our international network of relationships in Europe and Asia. We provide innovative wood products that support the development of the carpentry and construction sector in Palestine"
+    },
+    "infiniteLoop": {
+        "text": "Dalbah | High Quality Wood Since 1960"
+    },
+    "weAre": {
+        "sectionTitle": "About Us",
+        "mainTitle": "From the First Carpenter to Leadership in Wood Trading...",
+        "mainSubtitle": {
+            "highlight": "A Palestinian Success Story",
+            "text": "Started Since 1960"
+        },
+        "card1": {
+            "title": "From the First Nail\nThe Beginning",
+            "description": "From a simple carpenter carrying dreams in his heart and a hammer in his hand, the story began in 1960. Our beginning was humble but filled with passion and love for the craft."
+        },
+        "card2": {
+            "title": "A Craft We Learned\nAnd Quality We Maintained",
+            "description": "Through years of effort and perfection, the small carpentry shop transformed into a strong family company, distinguished by high craftsmanship and top-quality products that meet local market needs."
+        },
+        "card3": {
+            "title": "Local Leadership...\nAnd Global Partnerships",
+            "description": "Today, Bassam Dallah & Sons Company is one of the leading wood trading companies in Palestine, with extensive international relations and products used in all fields of design and construction."
+        }
+    },
+    "validation": {
+        "full_name": "Full name is required",
+        "message": "Message is required",
+        "invild_email": "Please enter a valid email",
+        "email": "Email is required",
+        "min_phone_length": "Phone number must be at least 6 digits",
+        "phone": "Phone number is required",
+        "subject": "Subject is required"
+    },
+    "contactUs": {
+        "validation": {
+            "full_name": "Full name is required",
+            "message": "Message is required",
+            "invild_email": "Please enter a valid email",
+            "email": "Email is required",
+            "min_phone_length": "Phone number must be at least 6 digits",
+            "phone": "Phone number is required",
+            "subject": "Subject is required"
+        },
+        "companyInfo": {
+            "title": "Company Information",
+            "nameLabel": "Company Name",
+            "nameValue": "Bassam Dallabah & Sons Company",
+            "foundedLabel": "Year Founded",
+            "foundedValue": "1960",
+            "industryLabel": "Industry",
+            "industryValue": "Timber Trade",
+            "crnLabel": "Official Registration Number",
+            "crnValue": "CRN: 562195909 -ABC"
+        },
+        "banner": {
+            "title": "We are here to help you and answer",
+            "titleHighlight": "all your inquiries",
+            "titleEnd": "at any time",
+            "subtitle": "Unleash your passion for fashion on a smart and secure shopping platform that allows you to browse and review the latest designs with complete integrity and transparency."
+        },
+        "call": "Call",
+        "email": "Email",
+        "location": "Location",
+        "formTitle": "Leave your message",
+        "formSubtitle": "Please fill out the form and provide the details you request and we will respond to you soon",
+        "nameLabel": "Name",
+        "namePlaceholder": "Enter your full name",
+        "emailLabel": "Email",
+        "emailPlaceholder": "Enter email address",
+        "phoneLabel": "Phone Number",
+        "phonePlaceholder": "Phone Number",
+        "subjectLabel": "Subject",
+        "subjectPlaceholder": "Enter subject",
+        "messageLabel": "Message",
+        "messagePlaceholder": "Share your opinion about products and service...",
+        "submitButton": "Send",
+        "mapAddress": "123 Dartmouth Street"
+    },
+    "categories": {
+        "bannerTitle": "Our wooden products...",
+        "bannerTitle2": "Quality that crafts the details",
+        "bannerDescription": "We offer a comprehensive selection of wood and carefully crafted derivatives to meet the needs of various industries such as furniture, construction, and even fine finishing. Every product we present goes through strict quality standards, reflecting our commitment to innovation and sustainability. Explore our diverse collection and discover what suits your next project.",
+        "sectionTitle1": "Discover ",
+        "sectionTitle2": "the wood categories ",
+        "sectionTitle3": "that create excellence",
+        "sectionDescription": "Our categories have been carefully selected to combine quality, durability, and variety. From natural pine wood to high-density MDF and multi-layer plywood, each category offers unique properties to suit your project needs. Start exploring our collection now.",
+        "searchPlaceholder": "Which wood category are you looking for?",
+        "popularSearches": "Popular searches:",
+        "searchOptions": {
+            "beech": "European Beech Wood",
+            "pine": "White Pine Wood",
+            "mdf": "High-Density MDF Boards"
+        },
+        "card": {
+            "title": "High-Density MDF Board Category",
+            "description": "High-density natural wood imported from Europe, suitable for luxury furniture and classic doors. Distinguished by ......",
+            "productsCount": "Products"
+        },
+        "page": {
+            "title": "Category",
+            "subtitle": "Pine Wood",
+            "productsCount": "Number of products: {{count}}",
+            "description": "Lightweight natural wood that is easy to process and shape, making it an ideal choice for interior work and high-end home decor. It features a moderate texture that gives it a warm aesthetic appearance and offers high flexibility in cutting and design, allowing for the creation of multiple forms suitable for various uses. In addition, it is characterized by its high resistance and durability, granting it a longer lifespan while maintaining its light weight and ease of installation."
+        },
+        "labels": {
+            "featured": "Featured",
+            "new": "New"
+        },
+        "popup": {
+            "title": "Moisture-Treated Pine Wood",
+            "description": "Specifically treated to resist moisture and various weather conditions, ideal for outdoor use"
+        }
+    },
+    "articles": {
+        "banner": {
+            "title": "Our Articles",
+            "subtitle": "Wooden Insights",
+            "tagline": "That Make a Difference",
+            "description": "Explore the latest analyses in the world of timber industry, and discover how carpentry and manufacturing techniques evolve with modern innovations. Expand your knowledge of the latest trends in furniture design and finishes, and learn about best practices that ensure quality and durability while maintaining resource sustainability. Here you'll find the expertise and ideas that help you develop your skills and craft, to always stay at the forefront of the world's wood creators."
+        },
+        "categories": {
+            "all": "All",
+            "news": "Health & Safety at Work",
+            "articles": "Finishes & Decorations",
+            "articles2": "Furniture Design"
+        },
+        "section": {
+            "title": "Articles",
+            "about": "About",
+            "woodWorld": "The World of Wood",
+            "subtitle": "Discover the latest articles and news in the world of wood and carpentry"
+        },
+        "articleCard": {
+            "author": "Salma Ibrahim",
+            "minutes": "minutes",
+            "badges": {
+                "featured": "Featured",
+                "mostRead": "Most Read",
+                "new": "New"
+            }
+        },
+        "validation": {
+            "full_name": "Full name is required",
+            "message": "Message is required",
+            "invild_email": "Please enter a valid email",
+            "email": "Email is required",
+            "min_phone_length": "Phone number must be at least 6 digits",
+            "phone": "Phone number is required",
+            "subject": "Subject is required"
+        },
+        "category": "Carpentry Techniques",
+        "title": "Latest Digital Carpentry Techniques for 2024",
+        "description": "Discover the latest developments in artificial intelligence technology, its practical applications, and how it's shaping our digital future across various industries and daily life.",
+        "minutes": "minutes",
+        "author": "Salma Ibrahim",
+        "content": {
+            "paragraph1": "The field of carpentry is witnessing a real revolution with the introduction of advanced digital technologies that are changing the way design and production are done. The year 2024 represents a qualitative leap thanks to the integration of smart CNC systems, 3D wood printing, virtual and augmented reality technologies in design, in addition to the use of robotics and automation in workshops. These developments not only increase efficiency but also open new horizons for creativity, reduce waste, and support sustainability in the wood industry.",
+            "listItem": "Smart CNC machines: Higher accuracy, production speed, and reduced error rate.",
+            "quote": "Discover the latest developments in artificial intelligence technology, its practical applications, and how it's shaping our digital future across various industries and daily life."
+        },
+        "share": {
+            "title": "Share this article",
+            "twitter": "Twitter",
+            "facebook": "Facebook",
+            "linkedin": "LinkedIn",
+            "whatsapp": "WhatsApp"
+        },
+        "relatedArticles": "Related articles"
+    },
+    "heroSection": {
+        "titlePart1": "From a passionate carpenter...",
+        "titlePart2": "to a pioneering name in the",
+        "titleHighlight": "world of wood",
+        "description": "Our journey began in 1960 from a small carpentry workshop in Palestine, led by founder Bassam Dalleh. Passion turned into a business that grew across generations, expanding to include international relationships and advanced production lines. Today, we continue our commitment to quality and sustainability to be the first choice for wood in Palestine.",
+        "contactButton": "Contact us",
+        "servicesButton": "Learn more about services"
+    },
+    "statsSection": {
+        "deliveryRate": "Safe delivery rate",
+        "satisfiedClients": "Satisfied customer",
+        "countriesServed": "Countries we serve",
+        "yearsExperience": "Years of experience"
+    },
+    "rootsSection": {
+        "titlePart1": "Our roots are deep",
+        "titlePart2": "...and our vision branches",
+        "titlePart3": "toward the future",
+        "description": "We are more than just a wood company – we are a family legacy that began in 1960 with a great passion for wood. We carefully select the best wood sources from nature and lead the market with innovation and confidence. Led by specialized experts, we continue to build on quality and commitment every day.",
+        "woodOrigin": "Wood comes from sustainably managed forests to ensure environmental quality and high durability."
+    },
+    "distributionSection": {
+        "titlePart1": "From the",
+        "titleHighlight1": "heart of Palestine",
+        "titlePart2": "to distribution networks",
+        "titleHighlight2": "around the world",
+        "description": "We pride ourselves on established business relationships extending to Europe and Asia, with trusted partners in various markets. We work to enhance international cooperation to ensure our wood products reach global customers. Our expansion is not only in distribution but in building bridges of trust and sustainability across borders."
+    },
+    "testimonialsSection": {
+        "titlePart1": "What do volunteers say",
+        "titleHighlight": "for the environment",
+        "titlePart2": "?",
+        "description": "European languages are members of the same family. Their separate existence is a myth. For science, music, sports, etc., Europe uses the same vocabulary.",
+        "volunteerText": "Our volunteer",
+        "testimonial": "Our dealings with Bassam Dalleh and his sons were among our best business decisions. The wood we receive is always exquisite, clean, and of very high quality, whether for furniture or construction."
+    },
+    "ctaSection": {
+        "titlePart1": "Be part of us",
+        "titleHighlight": "distinctive wood products",
+        "titlePart2": "for",
+        "description": "European languages are members of the same family. Their separate existence is a myth. For science, music, sports, etc., Europe uses the same vocabulary.",
+        "contactButton": "Contact us",
+        "servicesButton": "Learn more about services"
+    },
+    "about": {
+        "banner": {
+            "title": {
+                "line1": "From a passionate carpenter...",
+                "line2": "To a",
+                "line3": "leading name in the world of wood"
+            },
+            "description": "Our journey began in 1960 from a small carpentry workshop in Palestine, led by founder Bassam Dallah. Passion transformed into a business that grew across generations, expanding to include international relationships and advanced production lines. Today, we continue our commitment to quality and sustainability to be the first choice for wood in Palestine."
+        },
+        "vision": {
+            "sectionTitle": "Bassam Dalbah Sons co. for Wood",
+            "title": {
+                "part1": "Our roots are deep",
+                "part2": "... and our vision branches",
+                "part3": "towards the future"
+            },
+            "description": "We are more than just a wood company – we are a family legacy that began in 1960 with a great passion for wood. We carefully select the best wood sources from nature, and lead the market with innovation and confidence. Led by specialized experts, we continue to build on quality and commitment every day.",
+            "features": {
+                "sustainable": "Wood comes from sustainably managed forests to ensure environmental quality and high durability.",
+                "quality": "We believe that every piece of wood we produce carries our signature and trust. Learn about the vision from inside the company."
+            }
+        },
+        "team": {
+            "sectionTitle": "Our Team",
+            "title": {
+                "part1": "Our team",
+                "part2": "is the secret of",
+                "part3": "our strength"
+            },
+            "description": "Our true strength comes from dedicated people who stand behind our success every day, a tribute to our team at Dallah Wood.",
+            "name1": "Mahmoud Sami",
+            "position1": "Sales Manager",
+            "name2": "Bassam Dallah",
+            "position2": "Company Founder",
+            "name3": "Ahmed Hassan",
+            "position3": "Wood Expert"
+        },
+        "testimonials": {
+            "sectionTitle": "Reviews",
+            "title": {
+                "part1": "What do volunteers say",
+                "part2": "for the environment",
+                "part3": "?"
+            },
+            "description": "European languages are members of the same family. Their separate existence is a myth. For science, music, sport, etc, Europe uses the same vocabulary.",
+            "testimonialCard": {
+                "name": "Ruby George",
+                "role": "Environmental Volunteer",
+                "testimonialText": "Excellent experience with Dallah Wood, high quality and excellent service."
+            }
+        },
+        "sustainability": {
+            "sectionTitle": "Sustainability",
+            "title": {
+                "part1": "We are committed to building a greener and more sustainable future, through",
+                "part2": "our leading environmental initiatives",
+                "part3": "."
+            },
+            "cards": [
+                {
+                    "title": "Waste Reduction",
+                    "description": "Implementing reuse and recycling principles to reduce waste volume and contribute to a cleaner environment."
+                },
+                {
+                    "title": "Clean Energy",
+                    "description": "Utilizing renewable energy sources such as solar and wind to reduce carbon footprint."
+                },
+                {
+                    "title": "Water Conservation",
+                    "description": "Implementing smart and efficient water management systems to ensure optimal use of precious water resources."
+                },
+                {
+                    "title": "Eco-Friendly Materials",
+                    "description": "Using biodegradable and environmentally responsible materials in all our operations and products."
+                }
+            ]
+        },
+        "ctaSection": {
+            "titlePart1": "Get",
+            "titlePart2": "the best prices",
+            "titleHighlight": "with Dallah Wood",
+            "description": "We provide you with the finest quality wood at competitive prices. Contact us now for a special quote.",
+            "contactButton": "Contact Us Now"
+        }
+    },
+    "deliveryService2": "Stages of",
+    "deliveryService": "Delivery Service",
+    "deliveryServiceDescription": "We provide a fast and secure delivery service that covers all of Palestine, with full commitment to deadlines and precision in execution. Our team has a fleet of equipped trucks and professional drivers ready to transport your products efficiently. We ensure that your orders reach their destination on time and in the best possible condition, with careful monitoring of the shipping journey step by step. Our goal is to provide you peace of mind through integrated logistics solutions that guarantee speed and reliability.",
+    "specializedDelivery": "Specialized Delivery Service",
+    "specializedDeliveryDescription": "We provide a reliable delivery service that ensures your wooden products arrive on time and in the best condition. With a fleet of equipped trucks and professional drivers, we guarantee safe transport with close monitoring from pickup to delivery.",
+    "coverage": "Comprehensive coverage across all areas of Palestine",
+    "deliveryStepsTitle": "Delivery Service Stages",
+    "deliveryStepsSubtitle": "An organized process to ensure the best delivery service",
+    "steps": {
+        "1": {
+            "title": "Package Pickup",
+            "description": "We carefully collect your products from the factory or warehouse"
+        },
+        "2": {
+            "title": "Route Planning",
+            "description": "We select the best routes to ensure safe and fast delivery"
+        },
+        "3": {
+            "title": "Truck Transport",
+            "description": "Specially equipped trucks for transporting wooden products"
+        },
+        "4": {
+            "title": "On-Time Delivery",
+            "description": "Your products are delivered on time and in the best condition"
+        }
+    },
+    "featuresTitle": "Our Service ",
+    "featuresTitle2": "Features",
+    "featuresSubtitle": "We provide the best delivery service in the region",
+    "features": {
+        "1": {
+            "title": "Speed",
+            "description": "Fast delivery that meets your urgent needs"
+        },
+        "2": {
+            "title": "Commitment to Deadlines",
+            "description": "We respect your time and strictly adhere to agreed schedules"
+        },
+        "3": {
+            "title": "Available Trucks",
+            "description": "A fleet of ready and well-equipped trucks"
+        },
+        "4": {
+            "title": "Nationwide Coverage",
+            "description": "We deliver to all provinces and cities"
+        }
+    },
+    "successMessage": "Your order has been successfully received. We will contact you soon.",
+    "faq": "Frequently Asked Questions",
+    "whyChooseUs": "Why Choose Us",
+    "packagingServiceTitle": "Preparation & Packaging Service",
+    "packagingServiceDescription": "From receiving the order to preparing and packaging it with high quality – precise packaging solutions that keep your products safe until they reach their destination. We offer integrated solutions for preparing and packaging your orders with high professionalism, ensuring they arrive ready for shipping. We take care of every detail for your comfort.",
+    "precisePackagingTitle": "Precise Preparation & <mark class='mark-main'>Secure Packaging</mark>",
+    "precisePackagingDescription": "We provide integrated preparation and packaging services that ensure your wooden products arrive in the best possible condition. With a specialized team and the latest technologies, we preserve the quality of your products from preparation to delivery.",
+    "qualityCheck": "Comprehensive product quality check before packaging",
+    "highQualityMaterials": "Use of high-quality, moisture-resistant packaging materials",
+    "continuousTracking": "Continuous tracking of the process from start to finish",
+    "packagingStepsTitle1": "Stages of <mark class='mark-main'>Preparation & Packaging Service</mark>",
+    "packagingStepsTitle": "Steps of <mark class='mark-main'>Preparation & Packaging Service</mark>",
+    "packagingStepsSubtitle": "We are committed to a comprehensive process approach that guarantees the best results",
+    "steps2": {
+        "1": {
+            "title": "Order Reception",
+            "description": "Recording order details and specific packaging requirements"
+        },
+        "2": {
+            "title": "Product Preparation",
+            "description": "Thorough inspection and preparation of products for packaging"
+        },
+        "3": {
+            "title": "Packaging",
+            "description": "Professional packaging using the best protective materials"
+        },
+        "4": {
+            "title": "Delivery",
+            "description": "Safe and fast delivery ensuring product safety"
+        }
+    },
+    "featuresTitle3": "<mark class='text-[#6E8535] bg-[#6E8535]/10'>Features</mark> of Our Service",
+    "featuresSubtitle2": "Why choose our preparation & packaging service?",
+    "features2": {
+        "1": {
+            "title": "Speed",
+            "description": "Fast delivery that meets your urgent needs"
+        },
+        "2": {
+            "title": "Commitment to Deadlines",
+            "description": "We respect your time and stick to agreed schedules"
+        },
+        "3": {
+            "title": "Available Trucks",
+            "description": "A fleet of well-equipped, ready trucks"
+        }
+    },
+    "aboutFactory": {
+        "welcome": "Welcome to",
+        "ourFactory": "our factory",
+        "intro": "Here you will find detailed information about our factory, vision, and mission. We always strive for excellence and leadership in manufacturing. Our story began many years ago, during which we built a strong reputation based on quality and innovation.",
+        "about": "About the Factory",
+        "title": {
+            "part1": "About ",
+            "mark1": "Bassam Dallabah Factory",
+            "part2": ": From Palestine to ",
+            "mark2": "Global Markets"
+        },
+        "description": "Our factory was founded with a solid vision to provide high-quality industrial products that meet the changing needs of the market. Over the years, we have evolved to become leaders in manufacturing, supported by a team of experts and an unwavering commitment to innovation and excellence. We take pride in our rich history and look forward to a bright future of sustainable growth and production.",
+        "stagesTitle": "Manufacturing Stages",
+        "stagesSubtitle": {
+            "part1": "The manufacturing process ",
+            "mark1": "follows strict standards",
+            "part2": " ",
+            "mark2": "to ensure quality",
+            "part3": ", from preparation to delivery."
+        }
+    },
+    "stages": {
+        "1": {
+            "title": "Stage One: Wood Reception",
+            "description": "Utilizing renewable energy sources such as solar and wind to reduce carbon footprint.",
+            "albums": "{{count}} albums"
+        },
+        "2": {
+            "title": "Stage Two: Initial Processing",
+            "description": "Utilizing renewable energy sources such as solar and wind to reduce carbon footprint.",
+            "albums": "{{count}} albums"
+        },
+        "3": {
+            "title": "Stage Three: Shaping and Assembly",
+            "description": "Utilizing renewable energy sources such as solar and wind to reduce carbon footprint.",
+            "albums": "{{count}} albums"
+        },
+        "4": {
+            "title": "Stage Four: Finishing and Sanding",
+            "description": "Utilizing renewable energy sources such as solar and wind to reduce carbon footprint.",
+            "albums": "{{count}} albums"
+        },
+        "5": {
+            "title": "Stage Five: Quality Inspection",
+            "description": "Utilizing renewable energy sources such as solar and wind to reduce carbon footprint.",
+            "albums": "{{count}} albums"
+        },
+        "6": {
+            "title": "Stage Six: Packaging",
+            "description": "Utilizing renewable energy sources such as solar and wind to reduce carbon footprint.",
+            "albums": "{{count}} albums"
+        },
+        "7": {
+            "title": "Stage Seven: Delivery and Installation",
+            "description": "Utilizing renewable energy sources such as solar and wind to reduce carbon footprint.",
+            "albums": "{{count}} albums"
+        }
+    },
+    "albums": {
+        "header": {
+            "part1": "Albums ",
+            "mark1": "Stage Two"
+        },
+        "badge": {
+            "new": "New",
+            "featured": "Featured"
+        },
+        "card": {
+            "title": "Raw Material Inspection",
+            "description": "Documentation of precise inspection processes to ensure the quality of incoming raw materials.",
+            "imagesCount": "images",
+            "viewsCount": "views"
+        },
+        "popup": {
+            "title": "Moisture-Treated Pine Wood",
+            "description": "Specifically treated to withstand moisture and different weather conditions, ideal for outdoor use"
+        }
+    },
+    "call": "Call Us",
+    "email": "Email",
+    "location": "Address"
+}

@@ -1,0 +1,9 @@
+.swiper :global(.swiper-slide-active) {
+  width: 1550px !important; /* enlarge active slide */
+  z-index: 10;
+}
+
+.swiper :global(.swiper-slide-next),
+.swiper :global(.swiper-slide-prev) {
+  filter: blur(2px);
+}
